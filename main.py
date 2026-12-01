@@ -8,7 +8,7 @@ Running this file regenerates entry.txt from the text below.
 import os
 from pathlib import Path
 
-REVIEW = "My human says 'just one more episode' at midnight, then begs me to finish the report by 8am. Reliable? Never. Entertaining? Always."
+REVIEW = "My human says 'just one more episode' at midnight, then begs me to finish the report by 8am. ★★☆☆☆: great shows, terrible deadlines."
 
 # The grader runs this program in a sandbox where the repository is
 # read-only and only the output directory is writable. It tells the
